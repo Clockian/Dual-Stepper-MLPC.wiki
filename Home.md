@@ -1,5 +1,4 @@
-Welcome to the Dual-Stepper-MLPC wiki!
-
+### Project Description
 This project for CSC&EEE 230 is to control a laser pointer using two stepper motors connected to a ChipKit by Digilent, which is an offshoot of an Arduino.
 
 This project will be due on December 6th, 2016, however one of the goals of this project is to beat the schedule and have it turned in by December 1st, 2016.
