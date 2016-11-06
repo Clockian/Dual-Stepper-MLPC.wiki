@@ -36,4 +36,5 @@ Use the Oled to show the necessary information to the user
   
 >####One Extra Button  
 >* Crazy idea - when button 4 is clicked, a simple game appears on the Oled that can be played by the player  
+>* Ok idea - Allow changing of the manual and automatic X,Y coordinates  
 >* Boring idea - credits scroll through the Oled  
